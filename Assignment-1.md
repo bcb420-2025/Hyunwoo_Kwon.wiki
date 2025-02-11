@@ -1,28 +1,8 @@
 # Go through A1
 ## GSE273848 DataSet Exploration
 Dataset Overview
-GSE273848_Esophageal_Adenocarcinoma_Prognosis/
-├── data/
-│   ├── raw_data/
-│   │   └── GSE273848_totalRNAseq_raw_counts_matrix.txt.gz
-│   └── processed_data/
-│       └── [processed_data_files]
-├── scripts/
-│   ├── data_processing/
-│   │   └── [data_processing_scripts]
-│   ├── analysis/
-│   │   └── [analysis_scripts]
-│   └── visualization/
-│       └── [visualization_scripts]
-├── results/
-│   ├── figures/
-│   │   └── [figure_files]
-│   └── tables/
-│       └── [table_files]
-├── docs/
-│   ├── references/
-│   │   └── [reference_papers]
-│   └── supplementary_materials/
-│       └── [supplementary_files]
-├── LICENSE
-└── README.md
+Esophageal cancer, a highly lethal tumor, contributes to 5% of all cancer deaths, with its primary subtypes being esophageal squamous cell carcinoma (ESCC) and esophageal adenocarcinoma (EAC). While most studies focus on ESCC, this study investigates EAC using single-cell RNA sequencing (scRNA-seq) to analyze CD45+ immune cells from tumors and matched non-tumor tissues in therapy-naïve patients. By examining the transcriptional profiles of these immune cells and the entire transcriptome in a cohort of 23 patients, the study identifies distinct transcriptional signatures. These signatures were used to stratify a large cohort of TCGA EAC patients, revealing strong associations with prognosis and clinical outcomes. The findings suggest that these transcriptional profiles can improve prognosis accuracy post-surgery and potentially guide effective therapies, including immunotherapy, for EAC patients.
+
+Overall Experiment Design 
+Single Cell and RNA sequencing analysis of CD45+ cells from Tumoral and non-tumoral biopsies of EAC patients to extrapolate immune signature to improve diagnosis and treatments
+
