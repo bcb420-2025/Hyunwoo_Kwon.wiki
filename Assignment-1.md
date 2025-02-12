@@ -9,6 +9,11 @@ Esophageal cancer, a highly lethal tumor, contributes to 5% of all cancer deaths
 Single Cell and RNA sequencing analysis of CD45+ cells from Tumoral and non-tumoral biopsies of EAC patients to extrapolate immune signature to improve diagnosis and treatments
 
 **Normalized Data Graph**
+
 Raw count distribution 
-![](http://127.0.0.1:59379/chunk_output/s/4B047A47/c4zfrc071t1nh/000010.png)
+![000010](https://github.com/user-attachments/assets/2d47c278-4db3-40f4-b58c-219d15d9867b)
+
+Normalized Data 
+
+![000010 (1)](https://github.com/user-attachments/assets/9dfac3f6-23c0-4b98-9dc0-122e66d73685)
 
